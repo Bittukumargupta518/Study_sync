@@ -1,0 +1,13 @@
+node_modules/
+frontend/node_modules/
+frontend/build/
+backend/target/
+*.class
+*.jar
+*.war
+.env
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
